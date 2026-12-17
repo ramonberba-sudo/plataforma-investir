@@ -1,0 +1,93 @@
+[
+ {
+  "ticker": "MXRF11",
+  "preco": 8.3100004196167,
+  "ultimo_rendimento": 0.095,
+  "data_ultimo": "01/12/2026",
+  "rendimentos_12m": 1.1845359999999998,
+  "dy_12m": 14.254343443879595,
+  "dy_ultimo_anualizado": 13.718410859630051,
+  "pvp": 0.83719534,
+  "var_12m_cota": -12.249206068671603,
+  "giro_medio_21d": 17155272.854120117,
+  "pagamentos_12m": 12
+ },
+ {
+  "ticker": "HGLG11",
+  "preco": 142.1199951171875,
+  "ultimo_rendimento": 1.17,
+  "data_ultimo": "01/12/2026",
+  "rendimentos_12m": 13.55,
+  "dy_12m": 9.534196781267205,
+  "dy_ultimo_anualizado": 9.878975853062109,
+  "pvp": 0.89813507,
+  "var_12m_cota": -9.072301764367008,
+  "giro_medio_21d": 16798350.515598115,
+  "pagamentos_12m": 12
+ },
+ {
+  "ticker": "KNRI11",
+  "preco": 146.47999572753906,
+  "ultimo_rendimento": 1.1,
+  "data_ultimo": "01/12/2026",
+  "rendimentos_12m": 13.409999999999998,
+  "dy_12m": 9.15483369138223,
+  "dy_ultimo_anualizado": 9.011469405387434,
+  "pvp": 0.91444266,
+  "var_12m_cota": -2.3466695149739536,
+  "giro_medio_21d": 6367481.227980841,
+  "pagamentos_12m": 12
+ },
+ {
+  "ticker": "XPML11",
+  "preco": 84.41000366210938,
+  "ultimo_rendimento": 0.8,
+  "data_ultimo": "18/11/2026",
+  "rendimentos_12m": 10.02984,
+  "dy_12m": 11.882288312827397,
+  "dy_ultimo_anualizado": 11.373059570555764,
+  "pvp": null,
+  "var_12m_cota": -20.562768713394476,
+  "giro_medio_21d": 23891674.312937055,
+  "pagamentos_12m": 11
+ },
+ {
+  "ticker": "VISC11",
+  "preco": 97.4000015258789,
+  "ultimo_rendimento": 0.84,
+  "data_ultimo": "01/12/2026",
+  "rendimentos_12m": 10.049999999999999,
+  "dy_12m": 10.318274992356896,
+  "dy_ultimo_anualizado": 10.349075813229605,
+  "pvp": null,
+  "var_12m_cota": -10.72410367724933,
+  "giro_medio_21d": 6352354.083918617,
+  "pagamentos_12m": 12
+ },
+ {
+  "ticker": "KNCR11",
+  "preco": 100.33999633789062,
+  "ultimo_rendimento": 1.0,
+  "data_ultimo": "01/12/2026",
+  "rendimentos_12m": 13.573713,
+  "dy_12m": 13.527719249950042,
+  "dy_ultimo_anualizado": 11.9593386864302,
+  "pvp": 0.99476546,
+  "var_12m_cota": -4.746535194440204,
+  "giro_medio_21d": 24805137.984629676,
+  "pagamentos_12m": 12
+ },
+ {
+  "ticker": "BTLG11",
+  "preco": 94.37000274658203,
+  "ultimo_rendimento": 0.81,
+  "data_ultimo": "16/11/2026",
+  "rendimentos_12m": 8.862513000000002,
+  "dy_12m": 9.391239527457778,
+  "dy_ultimo_anualizado": 10.299883137761217,
+  "pvp": 0.88817555,
+  "var_12m_cota": -7.024627835879771,
+  "giro_medio_21d": 23381342.388481505,
+  "pagamentos_12m": 11
+ }
+]

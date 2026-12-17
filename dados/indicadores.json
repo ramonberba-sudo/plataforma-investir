@@ -1,0 +1,15 @@
+{
+ "selic_meta_aa": 13.75,
+ "selic_data": "27/01/2027",
+ "cdi_aa": 13.65,
+ "cdi_data": "16/12/2026",
+ "ipca_12m": 4.82,
+ "ipca_mes_ref": "01/11/2026",
+ "juro_real_aprox": 8.423964892196146,
+ "dolar_ptax": 5.7256,
+ "dolar_data": "17/12/2026",
+ "ibovespa": 165354.234375,
+ "ibov_data": "17/12/2026",
+ "ibov_var_mes": -2.6279851987727976,
+ "ibov_var_12m": 5.102261134452446
+}

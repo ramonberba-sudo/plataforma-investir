@@ -1,0 +1,47 @@
+{
+ "nota": "Princípios resumidos com nossas palavras a partir do conteúdo público de cada um (pesquisa de 17/12/2026). Confira direto nos canais.",
+ "mestres": [
+  {"nome": "Thiago Nigro", "quem": "O Primo Rico: empresário e um dos maiores canais de finanças do país.", "canal": "YouTube O Primo Rico", "link": "https://www.youtube.com/@oprimorico",
+   "principios": ["Primeiro arrumar as contas e gastar menos do que ganha; depois investir.", "Juros compostos são o motor da riqueza, e o tempo é o maior aliado.", "Aumentar a renda conta tanto quanto cortar gastos.", "Diversificar e pensar no longo prazo, não no ganho rápido."]},
+  {"nome": "Rian Tavares", "quem": "Planejador financeiro CFP, professor de MBA e autor de 'Não Existe Almoço Grátis'.", "canal": "Site oficial", "link": "https://riantavares.com.br/",
+   "principios": ["Começar do zero com segurança.", "Sair da poupança para opções que rendem mais com o mesmo risco.", "Montar uma primeira carteira diversificada.", "Entender um pouco de economia antes de investir."]},
+  {"nome": "Nathalia Arcuri", "quem": "Me Poupe!: jornalista e educadora financeira.", "canal": "YouTube Me Poupe!", "link": "https://www.youtube.com/@MePoupe",
+   "principios": ["Separar o dinheiro de investir assim que o salário cai.", "Reserva de emergência antes de qualquer risco.", "Sair das dívidas caras (cartão, cheque especial).", "Dar nome e prazo para cada sonho.", "Desconfiar de qualquer ganho garantido."]},
+  {"nome": "Bruno Perini", "quem": "Você Mais Rico: investidor e educador focado em renda passiva.", "canal": "Instagram @bruno_perini", "link": "https://www.instagram.com/bruno_perini/",
+   "principios": ["Aportar todo mês, sem parar.", "Construir renda passiva com dividendos e FIIs.", "Reinvestir os proventos.", "Pensar em décadas e ignorar o barulho do dia a dia."]},
+  {"nome": "Raul Sena", "quem": "Investidor Sardinha: educação de investimentos para o pequeno investidor.", "canal": "YouTube Investidor Sardinha", "link": "https://www.youtube.com/@InvestidorSardinha",
+   "principios": ["Investir é para todo mundo, mesmo com pouco.", "Entender a renda fixa (Tesouro, CDB com FGC) antes da variável.", "Fugir de taxas altas e de produto que você não entende.", "Consistência nos aportes."]},
+  {"nome": "Gustavo Cerbasi", "quem": "Autor de best-sellers de finanças pessoais e planejamento familiar.", "canal": "Site oficial", "link": "https://www.cerbasi.com.br/",
+   "principios": ["Planejar o orçamento e o padrão de vida antes de investir.", "Investir é consequência de gastar bem.", "Conversar sobre dinheiro em família e no casal.", "Mirar a independência financeira com metas claras."]},
+  {"nome": "Luiz Barsi Filho", "quem": "Maior investidor pessoa física da bolsa, o 'rei dos dividendos'.", "canal": "Perfil na CNN Brasil", "link": "https://www.cnnbrasil.com.br/economia/financas/de-engraxate-a-rei-da-bolsa-conheca-a-trajetoria-e-as-ideias-de-luiz-barsi/",
+   "principios": ["Carteira previdenciária: juntar ações de boas empresas para viver dos dividendos.", "Preferir setores perenes: energia, saneamento, bancos.", "Comprar quando está barato e ter paciência.", "Reinvestir os proventos e evitar vender."]},
+  {"nome": "Louise Barsi", "quem": "Ensina o método do pai pela Ações Garantem o Futuro.", "canal": "Instagram @louise.barsi", "link": "https://www.instagram.com/louise.barsi/",
+   "principios": ["Perder o medo da bolsa.", "Ação é ser sócio de um negócio, não ficha de aposta.", "Foco em renda de dividendos para a aposentadoria.", "Disciplina de longo prazo."]},
+  {"nome": "Charles Mendlowicz", "quem": "Economista Sincero: investidor em FIIs e dividendos.", "canal": "Instagram @charles.wicz", "link": "https://www.instagram.com/charles.wicz/",
+   "principios": ["Renda mensal com fundos imobiliários.", "Reinvestir tudo que entra.", "Paciência: a bola de neve demora a começar a rolar."]},
+  {"nome": "Nath Finanças", "quem": "Educação financeira para quem ganha pouco.", "canal": "Instagram @nathfinancas", "link": "https://www.instagram.com/nathfinancas/",
+   "principios": ["Orçamento simples que cabe na vida real.", "Sair das dívidas primeiro.", "Reserva possível mesmo com pouco dinheiro."]},
+  {"nome": "Alexandre Wolwacz (Stormer)", "quem": "Trader desde 1998; referência de trade com método e disciplina.", "canal": "Entrevista InfoMoney", "link": "https://www.infomoney.com.br/mercados/traders-tem-que-ter-regras-para-nao-entrar-em-modo-vida-louca-diz-stormer/",
+   "principios": ["Ter um plano escrito e seguir à risca.", "Regras para não operar no impulso.", "Erro de processo pesa mais que o prejuízo de uma operação.", "Trade é profissão de alto risco, não renda extra fácil."]}
+ ],
+ "trilha": [
+  {"passo": "Saiba para onde vai seu dinheiro", "texto": "Anote ganhos e gastos por um mês. Sem isso, nunca sobra para investir."},
+  {"passo": "Quite as dívidas caras", "texto": "Os juros do cartão e do cheque especial são muito maiores que qualquer investimento."},
+  {"passo": "Pague-se primeiro", "texto": "Separe o valor de investir quando receber, não o que sobrar no fim do mês."},
+  {"passo": "Monte a reserva de emergência", "texto": "Alguns meses de custo de vida num lugar seguro e de resgate rápido, como Tesouro Selic ou CDB de liquidez diária."},
+  {"passo": "Defina objetivos e prazos", "texto": "Curto, médio e longo prazo pedem investimentos diferentes."},
+  {"passo": "Abra conta numa corretora autorizada", "texto": "Fuja de quem pede Pix para 'investir por você' ou promete retorno garantido."},
+  {"passo": "Comece pela renda fixa", "texto": "Tesouro Direto e CDBs com garantia do FGC para aprender sem sustos."},
+  {"passo": "Aporte todo mês", "texto": "A constância vale mais que o valor; os juros compostos trabalham com o tempo."},
+  {"passo": "Conheça a renda variável aos poucos", "texto": "Com a reserva pronta: FIIs e ações de boas empresas pagadoras de dividendos, pouco a pouco."},
+  {"passo": "Diversifique", "texto": "Nunca todo o dinheiro num único ativo, setor ou 'dica'."},
+  {"passo": "Reinvista e pense em anos", "texto": "Rendimentos de volta para a carteira; ignore a oscilação do dia a dia."},
+  {"passo": "Continue estudando", "texto": "Desconfie de atalhos: day trade, pirâmides e dinheiro fácil não são caminho para iniciante."}
+ ],
+ "alertas": [
+  {"texto": "Estudo da FGV com day traders de mini-índice (2013–2015): 97% dos que insistiram por mais de 300 dias perderam dinheiro; só 1,1% ganhou mais que um salário mínimo.", "fonte": "Chague, De-Losso e Giovannetti (FGV, 2019)", "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3423101"},
+  {"texto": "A CVM classifica o day trade como de alto risco e não recomendado para quem não entende seus riscos.", "fonte": "CVM via Suno", "link": "https://www.suno.com.br/noticias/?p=142410"},
+  {"texto": "Até traders profissionais dizem: só opere com dinheiro que pode perder inteiro, nunca com a reserva, sempre com stop e limite de perda diária.", "fonte": "B3 Bora Investir", "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/day-trade/gerenciamento-de-risco-no-day-trade-tecnicas-para-proteger-seu-capital/"},
+  {"texto": "Cuidado com CFDs e forex oferecidos por empresas fora da regulação brasileira.", "fonte": "B3 Bora Investir", "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/day-trade/conheca-os-riscos-de-investir-em-mercados-nao-regulados-como-cfds-e-forex/"}
+ ]
+}
