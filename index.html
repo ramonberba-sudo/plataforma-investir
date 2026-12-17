@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plataforma Investir</title>
+<meta name="claude:search" content="Plataforma pessoal de educação em investimentos para quem nunca investiu: painel escuro com dourado, globo 3D, indicadores do dia (Selic, CDI, IPCA, dólar, Ibovespa), questionário de perfil, trilha de aulas com quiz, tabelas de ações, FIIs e Tesouro Direto, simulador de juros compostos, mestres das finanças e vitrine de imóveis e terrenos. Tem uma chave Tutorial que explica cada botão em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div class="luz" aria-hidden="true"><span class="l1"></span><span class="l2"></span><span class="l3"></span></div>
+
+<nav class="lateral" aria-label="Menu principal">
+  <a class="marca" href="#inicio" data-tip="Esta é a sua plataforma de estudo. Toque aqui para voltar ao painel inicial.">
+    <span class="moeda mini" aria-hidden="true"><i>R$</i></span>
+  </a>
+  <a class="nav" href="#inicio" data-view="inicio" data-tip="Início: o painel com os números do dia (juros, inflação, dólar, bolsa) e o seu progresso.">
+    <svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></a>
+  <a class="nav" href="#guia" data-view="guia" data-tip="Me guie: um questionário rápido que descobre seu perfil e mostra os próximos passos, em ordem.">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Me guie</span></a>
+  <a class="nav" href="#aprender" data-view="aprender" data-tip="Aprender: aulas curtas, do zero, com exemplo em reais e um mini teste no final de cada uma.">
+    <svg viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c3 3 9 3 12 0v-5"/></svg><span>Aprender</span></a>
+  <a class="nav" href="#mercado" data-view="mercado" data-tip="Mercado: preços de ações, fundos imobiliários e títulos do Tesouro, com explicação de cada coluna.">
+    <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Mercado</span></a>
+  <a class="nav" href="#simulador" data-view="simulador" data-tip="Simulador: veja quanto seu dinheiro pode virar com o tempo, comparando poupança, CDI e Tesouro IPCA+.">
+    <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h4"/></svg><span>Simulador</span></a>
+  <a class="nav" href="#mestres" data-view="mestres" data-tip="Mestres: o que os educadores financeiros mais conhecidos do Brasil ensinam, resumido.">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>Mestres</span></a>
+  <a class="nav" href="#imoveis" data-view="imoveis" data-tip="Imóveis e terrenos: anúncios reais coletados na internet, com foto, preço por metro quadrado e onde foram achados.">
+    <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg><span>Imóveis</span></a>
+  <a class="nav nav-ajustes" href="#ajustes" data-view="ajustes" data-tip="Ajustes: opções deste aparelho, como a chave do Google Maps para o mapa da aba Imóveis.">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Ajustes</span></a>
+</nav>
+
+<header class="topo">
+  <div class="titulo">
+    <strong>Plataforma Investir</strong>
+    <small id="dataDados" data-tip="Dia em que os números foram coletados. Bolsa e câmbio mudam toda hora; aqui é uma foto daquele momento.">carregando dados…</small>
+  </div>
+  <div class="topo-dir">
+  <a class="engrenagem" href="#ajustes" aria-label="Ajustes" data-tip="Ajustes: opções deste aparelho, como a chave do Google Maps.">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></a>
+  <button id="chaveTutorial" class="chave" role="switch" aria-checked="true" data-tip-force="1">
+    <span class="trilho"><span class="bola"></span></span>
+    <span class="rot">Tutorial <b id="estadoTutorial">ligado</b></span>
+  </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- INÍCIO -->
+<section id="v-inicio" class="view" aria-labelledby="h-inicio">
+  <div class="grade-hero">
+    <article class="card hero tilt" data-tip="Este globo é só decoração: lembra que o dinheiro do mundo todo está ligado. Juros dos EUA, dólar e petróleo mexem com o seu bolso aqui.">
+      <div class="hero-txt">
+        <h1 id="h-inicio">Seu dinheiro, explicado do zero.</h1>
+        <p>Os números do dia em linguagem simples, um caminho em passos e um lugar para treinar sem arriscar um real.</p>
+        <div class="acoes-hero">
+          <a class="btn ouro" href="#guia" data-tip="Comece por aqui: 8 perguntas rápidas e você recebe um plano de próximos passos.">Descobrir meu perfil</a>
+          <a class="btn" href="#aprender" data-tip="Vai para a trilha de aulas curtas.">Começar a aprender</a>
+        </div>
+      </div>
+      <div class="globo-wrap">
+        <canvas id="globo" aria-label="Globo de pontos dourados girando" role="img"></canvas>
+        <div class="moedas" aria-hidden="true">
+          <span class="moeda m1"><i>R$</i></span><span class="moeda m2"><i>R$</i></span><span class="moeda m3"><i>R$</i></span>
+        </div>
+      </div>
+    </article>
+    <article class="card gauge-card tilt" data-tip="Seu progresso: cada aula concluída e o questionário respondido enchem este medidor. Fica salvo só neste aparelho.">
+      <h2>Seu progresso</h2>
+      <div class="gauge" id="gauge"></div>
+      <p class="sub" id="gaugeTxt"></p>
+      <a class="btn ouro full" id="gaugeBtn" href="#aprender" data-tip="Leva você para o próximo passo que falta.">Continuar</a>
+    </article>
+  </div>
+
+  <h2 class="secao">Os números do dia</h2>
+  <div class="grade-ind" id="indicadores"></div>
+
+  <div class="grade-2">
+    <article class="card tilt-leve" data-tip="Gráfico do Ibovespa no último ano. O Ibovespa é a média das ações mais negociadas do Brasil: se ele sobe, a bolsa em geral subiu.">
+      <div class="card-top"><h2>Ibovespa em 1 ano</h2><span class="pill" id="ibovVar"></span></div>
+      <div class="grafico" id="graficoIbov"></div>
+      <p class="nota" id="notaIbov"></p>
+    </article>
+    <article class="card mapa-card" data-tip="Mapa decorativo: a bolsa brasileira é uma pequena parte do mercado mundial. Investir 'no exterior' é comprar um pedaço dessa fatia maior.">
+      <h2>O Brasil no mapa do dinheiro</h2>
+      <canvas id="mapa" aria-hidden="true"></canvas>
+      <p class="sub">A bolsa brasileira é pequena perto da mundial. Por isso muita gente guarda uma parte em ativos de fora, como o IVVB11, que acompanha as 500 maiores empresas dos EUA.</p>
+    </article>
+  </div>
+  <p class="fonte" id="fonteInicio"></p>
+</section>
+
+<!-- ME GUIE -->
+<section id="v-guia" class="view" hidden aria-labelledby="h-guia">
+  <div class="cab-view">
+    <h1 id="h-guia">Me guie</h1>
+    <p>Responda com sinceridade. Não existe resposta certa; o objetivo é achar um caminho que combine com a sua vida.</p>
+  </div>
+  <div id="guiaArea"></div>
+</section>
+
+<!-- APRENDER -->
+<section id="v-aprender" class="view" hidden aria-labelledby="h-aprender">
+  <div class="cab-view">
+    <h1 id="h-aprender">Aprender</h1>
+    <p>Aulas de 3 minutos, na ordem certa. Cada uma termina com 2 perguntas; acertando, ela conta no seu progresso.</p>
+  </div>
+  <div class="barra-prog" data-tip="Quantas aulas você já concluiu."><span id="progAulas"></span></div>
+  <div class="grade-mod" id="modulos"></div>
+</section>
+
+<!-- MERCADO -->
+<section id="v-mercado" class="view" hidden aria-labelledby="h-mercado">
+  <div class="cab-view">
+    <h1 id="h-mercado">Mercado</h1>
+    <p>Uma foto dos preços. Toque numa linha de ação ou fundo para ver o gráfico. Nada aqui é indicação de compra.</p>
+  </div>
+  <div class="abas" role="tablist">
+    <button role="tab" class="aba on" data-aba="acoes" data-tip="Ações de empresas e ETFs (fundos que copiam um índice) negociados na bolsa B3.">Ações e ETFs</button>
+    <button role="tab" class="aba" data-aba="fiis" data-tip="Fundos imobiliários: você compra cotas de um fundo que tem imóveis e recebe parte dos aluguéis.">Fundos imobiliários</button>
+    <button role="tab" class="aba" data-aba="tesouro" data-tip="Títulos do governo federal. É o investimento considerado mais seguro do Brasil.">Tesouro Direto</button>
+  </div>
+  <div id="painelMercado"></div>
+  <div id="detalheAtivo" class="card detalhe" hidden></div>
+  <p class="fonte" id="fonteMercado"></p>
+</section>
+
+<!-- SIMULADOR -->
+<section id="v-simulador" class="view" hidden aria-labelledby="h-sim">
+  <div class="cab-view">
+    <h1 id="h-sim">Simulador</h1>
+    <p>Mexa nos valores e veja os juros compostos trabalhando. Usa as taxas reais do dia.</p>
+  </div>
+  <div class="grade-sim">
+    <form class="card controles" id="formSim" autocomplete="off">
+      <label data-tip="Quanto você coloca no primeiro dia. Pode ser zero.">Valor inicial (R$)
+        <input id="simInicial" type="number" inputmode="decimal" min="0" step="100" value="1000"></label>
+      <label data-tip="Quanto você vai guardar todo mês. A constância pesa mais que o valor.">Por mês (R$)
+        <input id="simMensal" type="number" inputmode="decimal" min="0" step="50" value="300"></label>
+      <label data-tip="Por quantos anos o dinheiro fica aplicado.">Prazo: <b id="simPrazoTxt">10 anos</b>
+        <input id="simPrazo" type="range" min="1" max="40" value="10"></label>
+      <label data-tip="CDBs costumam pagar um percentual do CDI. 100% é o padrão de um bom CDB de banco grande; bancos menores pagam mais (com garantia do FGC até R$ 250 mil).">Rende quanto do CDI: <b id="simPctTxt">100%</b>
+        <input id="simPct" type="range" min="80" max="130" step="5" value="100"></label>
+      <div class="taxas" id="simTaxas"></div>
+    </form>
+    <div class="card resultado">
+      <div class="res-cards" id="simRes"></div>
+      <div class="grafico alto" id="graficoSim"></div>
+      <div class="legenda" id="simLeg"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Quanto é seu e quanto são juros</h2>
+    <div id="simBarras"></div>
+    <p class="nota" id="simNota"></p>
+  </div>
+</section>
+
+<!-- MESTRES -->
+<section id="v-mestres" class="view" hidden aria-labelledby="h-mestres">
+  <div class="cab-view">
+    <h1 id="h-mestres">Mestres</h1>
+    <p>O que dizem os educadores financeiros mais seguidos do Brasil. Repare como quase todos falam a mesma coisa.</p>
+  </div>
+  <div class="grade-mestres" id="mestres"></div>
+  <h2 class="secao">A trilha em que todos concordam</h2>
+  <ol class="trilha" id="trilha"></ol>
+  <h2 class="secao">Alertas sérios</h2>
+  <div class="alertas" id="alertas"></div>
+  <p class="fonte" id="notaMestres"></p>
+</section>
+
+<!-- IMÓVEIS -->
+<section id="v-imoveis" class="view" hidden aria-labelledby="h-imoveis">
+  <div class="cab-view">
+    <h1 id="h-imoveis">Imóveis e terrenos</h1>
+    <p>Anúncios reais encontrados na internet. Use para ter noção de preço por região, não como garantia de nada.</p>
+  </div>
+  <form class="card local-card" id="formLocal" autocomplete="off" data-tip="Escolha primeiro ONDE quer procurar: o estado (UF), depois a cidade e, se quiser, o bairro. Só então os anúncios aparecem. Vale qualquer lugar do Brasil.">
+    <h2>Onde você quer procurar?</h2>
+    <div class="local-campos">
+      <label data-tip="O estado. É obrigatório para começar a busca.">Estado (UF)
+        <select id="lUf"><option value="">Escolha o estado</option></select></label>
+      <label data-tip="Digite a cidade. Aparecem sugestões das cidades que já têm anúncios coletados, mas pode escrever qualquer uma.">Cidade
+        <input id="lCidade" type="text" list="listaCidades" placeholder="Digite a cidade"></label>
+      <label data-tip="Opcional: parte do nome do bairro, para afunilar.">Bairro (opcional)
+        <input id="lBairro" type="text" placeholder="Ex.: Centro"></label>
+      <button class="btn ouro" type="submit" data-tip="Mostra os anúncios do local escolhido.">Mostrar anúncios</button>
+    </div>
+    <datalist id="listaCidades"></datalist>
+  </form>
+  <div id="areaImoveis" hidden>
+    <div class="card filtros" id="filtrosImoveis">
+      <label data-tip="Casa, apartamento, terreno ou imóvel de leilão.">Tipo
+        <select id="fTipo"><option value="">Todos</option></select></label>
+      <label data-tip="Preço máximo que você quer ver. Deixe vazio para ver tudo.">Até (R$)
+        <input id="fMax" type="number" inputmode="numeric" min="0" step="10000" placeholder="Sem limite"></label>
+      <label data-tip="De onde veio o anúncio: portal de imóveis, site de imobiliária, marketplace, rede social ou leilão.">Onde foi achado
+        <select id="fFonte"><option value="">Todos</option></select></label>
+      <label data-tip="Ordem dos cards. 'Menor R$/m²' ajuda a achar o metro quadrado mais barato da região.">Ordenar
+        <select id="fOrdem">
+          <option value="preco">Menor preço</option>
+          <option value="m2">Menor R$/m²</option>
+          <option value="recente">Mais recente</option>
+        </select></label>
+    </div>
+    <div class="linha-busca">
+      <p id="contImoveis" class="contador" data-tip="Quantos anúncios aparecem com o local e os filtros escolhidos."></p>
+      <button class="btn peq" type="button" id="verLocal" data-tip="Abre a vista de satélite do Google no local escolhido, aqui mesmo no site.">Ver o local no satélite</button>
+      <div class="abas modo" role="tablist">
+        <button class="aba on" type="button" data-modo="lista" data-tip="Mostra os anúncios em cards, com foto.">Lista</button>
+        <button class="aba" type="button" data-modo="mapa" data-tip="Mostra os anúncios num mapa de satélite. Dá para ampliar até ver a rua.">Mapa</button>
+      </div>
+    </div>
+    <div class="grade-imoveis" id="imoveis"></div>
+    <div id="mapaWrap" class="card mapa-wrap" hidden>
+      <div id="mapaReal"></div>
+      <div id="mapaFalha" class="mapa-falha" hidden></div>
+      <p class="nota mapa-aviso" id="mapaAviso" hidden></p>
+    </div>
+    <h3 class="sub-buscas">Buscar mais neste local</h3>
+    <div class="buscas" id="buscasMais" data-tip="Abrem buscas prontas nos maiores sites de imóveis e leilões, já no local escolhido. Abrem fora daqui."></div>
+  </div>
+  <p class="aviso-imovel" id="avisoImoveis"></p>
+</section>
+
+<!-- AJUSTES -->
+<section id="v-ajustes" class="view" hidden aria-labelledby="h-ajustes">
+  <div class="cab-view">
+    <h1 id="h-ajustes">Ajustes</h1>
+    <p>Opções que ficam guardadas só neste aparelho, neste navegador.</p>
+  </div>
+  <form class="card ajuste" id="formChave" autocomplete="off">
+    <h2>Chave do Google Maps</h2>
+    <p class="sub">Com uma chave da Google Maps JavaScript API, o mapa da aba Imóveis passa a ser o do Google, com satélite, Street View (o bonequinho) e tela cheia. Sem chave, o site usa o mapa de satélite gratuito da Esri.</p>
+    <label data-tip="A chave é um código que o Google dá na sua conta do Google Cloud para liberar o mapa. Ela fica salva SÓ neste aparelho (no navegador), nunca vai para o site, o código ou qualquer servidor nosso. No Google Cloud, restrinja a chave ao endereço do seu site.">Chave (fica só neste aparelho)
+      <input id="gmChave" type="password" autocomplete="off" spellcheck="false" placeholder="Cole aqui a chave"></label>
+    <div class="acoes-hero">
+      <button class="btn ouro" type="submit" data-tip="Guarda a chave neste navegador e passa a usar o mapa do Google.">Salvar</button>
+      <button class="btn" type="button" id="gmRemover" data-tip="Apaga a chave deste aparelho. O mapa volta a ser o gratuito.">Remover</button>
+    </div>
+    <p class="nota" id="gmStatus"></p>
+  </form>
+  <div class="card ajuste" style="margin-top:16px">
+    <h2>Dados salvos neste aparelho</h2>
+    <p class="sub">Seu progresso nas aulas, as respostas do questionário, o último local escolhido em Imóveis e a preferência do Tutorial ficam no navegador. Nada disso sai do seu aparelho.</p>
+    <div class="acoes-hero" style="margin-top:12px"><button class="btn" type="button" id="zerarTudo" data-tip="Apaga progresso, respostas e o local escolhido. A chave do Google Maps não é apagada aqui.">Zerar meu progresso</button></div>
+    <p class="nota" id="zerarStatus"></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="aviso-fixo" data-tip="Lembrete importante: aqui você aprende. Quem decide é você.">
+  Conteúdo educativo, não é recomendação de investimento. Decisões são suas; se quiser, consulte um profissional certificado (CVM/ANBIMA).
+</footer>
+
+<div id="balao" class="balao" role="tooltip" hidden></div>
+<div id="modal" class="modal" hidden>
+  <div class="modal-caixa" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+    <button class="fechar" id="modalFechar" aria-label="Fechar" data-tip="Fecha esta janela.">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="modalCorpo"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js?v=5"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
